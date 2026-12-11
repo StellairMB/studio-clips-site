@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité · Studio Clips</title>
+<style>
+  :root { --fond: #F6F5F2; --surface: #fff; --encre: #1C1D21; --encre-2: #5B5F68; --trait: #E6E3DD; --accent: #2F5BE0; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --fond: #141518; --surface: #1F2026; --encre: #ECEDF0; --encre-2: #A3A7B0; --trait: #2D2F36; --accent: #6E95FF; } }
+  body { margin: 0; background: var(--fond); color: var(--encre); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 80px; }
+  h1 { font-size: 30px; letter-spacing: -.02em; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 36px 0 8px; }
+  p, li { color: var(--encre-2); }
+  a { color: var(--accent); }
+  code { font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">← Studio Clips</a></p>
+  <h1>Règles de confidentialité</h1>
+  <p>Dernière mise à jour : 11 décembre 2026</p>
+
+  <h2>En bref</h2>
+  <p>Studio Clips fonctionne sur un Mac : le vôtre, ou celui de la personne qui vous a ouvert un espace. Il n'y a pas de serveur Studio Clips dans le cloud. Nous ne vendons ni ne partageons aucune donnée.</p>
+
+  <h2>Données Google / YouTube utilisées</h2>
+  <p>Quand vous connectez une chaîne YouTube, vous autorisez Studio Clips, avec votre compte Google, à lire en lecture seule :</p>
+  <ul>
+    <li>les informations publiques de votre chaîne (nom, image, nombre d'abonnés) et la liste de vos vidéos avec leurs vues, likes et commentaires (<code>youtube.readonly</code>) ;</li>
+    <li>les statistiques YouTube Analytics de vos vidéos : durée et pourcentage regardés, courbe de rétention, sources de trafic, abonnés gagnés, partages (<code>yt-analytics.readonly</code>).</li>
+  </ul>
+  <p>Studio Clips ne publie, ne modifie et ne supprime rien sur votre chaîne.</p>
+
+  <h2>Où sont rangées vos données</h2>
+  <p>Les statistiques lues chez Google, et ce que vous saisissez dans l'app (campagnes, programme, notes), sont enregistrés uniquement sur votre Mac, dans <code>~/Library/Application Support/StudioClips</code>. Le jeton d'accès Google y est rangé avec des droits réservés à votre compte utilisateur du Mac.</p>
+  <p>Ces données ne sont envoyées à personne. Si vous choisissez de brancher votre propre assistant (par exemple Claude via le MCP intégré), c'est cet assistant, sur votre Mac et avec votre compte, qui lit les données que vous lui demandez.</p>
+  <h3>Si un ami vous a ouvert un espace sur son Mac</h3>
+  <p>Certains utilisateurs ouvrent l'app sur leur téléphone dans un « espace » hébergé sur le Mac d'un ami, par un réseau privé Tailscale. Dans ce cas, vos statistiques, votre jeton d'accès Google et votre mot de passe sont enregistrés sur le Mac de cet ami, dans un dossier séparé réservé à votre espace (droits réservés au compte du Mac), et ne sont envoyés nulle part ailleurs. Votre espace est protégé par un mot de passe que vous choisissez. Vous pouvez demander à cet ami de supprimer votre espace et ses données à tout moment, et retirer l'accès de l'app à votre compte Google sur <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+  <h2>Utilisation des données Google</h2>
+  <p>L'usage des informations reçues des API Google respecte la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, y compris les exigences d'usage limité (Limited Use). Les données servent seulement à vous afficher vos statistiques dans l'app ; elles ne servent ni à la publicité ni à entraîner des modèles d'IA.</p>
+
+  <h2>Supprimer vos données et retirer l'accès</h2>
+  <ul>
+    <li>Retirer l'accès de Studio Clips à votre compte : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Effacer toutes les données de l'app : supprimez le dossier <code>~/Library/Application Support/StudioClips</code>.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Une question : <a href="mailto:mart1.billiet@gmail.com">mart1.billiet@gmail.com</a></p>
+</main>
+</body>
+</html>
